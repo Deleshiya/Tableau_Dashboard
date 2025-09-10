@@ -1,0 +1,2589 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0818.1050                               -->
+<workbook original-version='18.1' source-build='2025.2.2 (20252.25.0818.1050)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <_.fcp.IndividualControlFormatting.true...IndividualControlFormatting />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource hasconnection='false' inline='true' name='Parameters' version='18.1'>
+      <aliases enabled='yes' />
+      <column caption='Start Date' datatype='date' name='[Parameter 1]' param-domain-type='range' role='measure' type='quantitative' value='#1900-01-05#'>
+        <calculation class='tableau' formula='#1900-01-05#' />
+        <range max='#2014-03-17#' min='#1900-01-05#' />
+      </column>
+      <column caption='End Date' datatype='date' name='[Parameter 2]' param-domain-type='range' role='measure' type='quantitative' value='#2014-03-17#'>
+        <calculation class='tableau' formula='#2014-03-17#' />
+        <range max='#2014-03-17#' min='#1900-01-05#' />
+      </column>
+    </datasource>
+    <datasource caption='query (Mag6PlusEarthquakes_1900-2013)' inline='true' name='federated.0oyigft0bcj7ed1dq0ymp1oaz037' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Mag6PlusEarthquakes_1900-2013' name='excel-direct.1ktr02n007p4hm132olqs06k60rs'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/DELL/Downloads/Mag6PlusEarthquakes_1900-2013.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.1ktr02n007p4hm132olqs06k60rs' name='query' table='[query$]' type='table'>
+          <columns gridOrigin='A1:R8314:no:A1:R8314:0' header='yes' outcome='6'>
+            <column datatype='string' name='time' ordinal='0' />
+            <column datatype='date' name='Date' ordinal='1' />
+            <column datatype='datetime' name='Time' ordinal='2' />
+            <column datatype='real' name='F4' ordinal='3' />
+            <column datatype='real' name='latitude' ordinal='4' />
+            <column datatype='real' name='longitude' ordinal='5' />
+            <column datatype='real' name='depth' ordinal='6' />
+            <column datatype='real' name='mag' ordinal='7' />
+            <column datatype='string' name='magType' ordinal='8' />
+            <column datatype='integer' name='nst' ordinal='9' />
+            <column datatype='real' name='gap' ordinal='10' />
+            <column datatype='real' name='dmin' ordinal='11' />
+            <column datatype='real' name='rms' ordinal='12' />
+            <column datatype='string' name='net' ordinal='13' />
+            <column datatype='string' name='id' ordinal='14' />
+            <column datatype='string' name='updated' ordinal='15' />
+            <column datatype='string' name='place' ordinal='16' />
+            <column datatype='string' name='type' ordinal='17' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[query]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:R8314:no:A1:R8314:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>time</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[time]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>time</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Date]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>Date</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Time</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Time]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>Time</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F4</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[F4]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>F4</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>latitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[latitude]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>latitude</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>longitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[longitude]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>longitude</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>depth</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[depth]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>depth</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mag</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[mag]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>mag</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>magType</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[magType]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>magType</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>nst</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[nst]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>nst</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gap</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[gap]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>gap</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dmin</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[dmin]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>dmin</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rms</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[rms]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>rms</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>net</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[net]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>net</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>id</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[id]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>id</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>updated</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[updated]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>updated</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>place</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[place]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>place</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[type]</local-name>
+            <parent-name>[query]</parent-name>
+            <remote-alias>type</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[query_8C2842A278274749A6492FF7DC0B8E85]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column aggregation='Sum' caption='Study Period' datatype='integer' name='[Calculation_1870682745690198016]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='IF [Date]&gt;= [Parameters].[Parameter 1] AND [Date] &lt;= [Parameters].[Parameter 2] THEN 1&#13;&#10;ELSE 0&#13;&#10;END' />
+      </column>
+      <column caption='Total Earthquakes' datatype='string' name='[Calculation_1870682745690812417]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='&quot;Total Earthquakes&quot;' />
+      </column>
+      <column caption='Average Dmin' datatype='string' name='[Calculation_1870682745691090946]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='&quot;Average Dmin&quot;' />
+      </column>
+      <column caption='Average Depth' datatype='string' name='[Calculation_1870682745691217923]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='&quot;Average Depth&quot;' />
+      </column>
+      <column caption='Average Gap' datatype='string' name='[Calculation_1870682745691643909]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='&quot;Average Gap&quot;' />
+      </column>
+      <column caption='Average Nst' datatype='string' name='[Calculation_1870682745691729926]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='&quot;Average Nst&quot;' />
+      </column>
+      <column caption='Average Rms' datatype='string' name='[Calculation_1870682745691836423]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='&quot;Average Rms&quot;' />
+      </column>
+      <column caption='Max Gap' datatype='string' name='[Calculation_1870682745691942920]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='&quot;Max Gap&quot;' />
+      </column>
+      <column aggregation='None' datatype='integer' name='[Depth (bin)]' role='dimension' type='quantitative'>
+        <calculation class='bin' decimals='1' formula='[depth]' peg='0' size='50' />
+      </column>
+      <column datatype='real' hidden='true' name='[F4]' role='measure' type='quantitative' />
+      <column aggregation='None' datatype='integer' name='[Mag (bin)]' role='dimension' type='quantitative'>
+        <calculation class='bin' decimals='-2' formula='[mag]' peg='0' size='0.25' />
+      </column>
+      <column caption='query' datatype='table' name='[__tableau_internal_object_id__].[query_8C2842A278274749A6492FF7DC0B8E85]' role='measure' type='quantitative' />
+      <column caption='Depth' datatype='real' name='[depth]' role='measure' type='quantitative' />
+      <column caption='Dmin' datatype='real' name='[dmin]' role='measure' type='quantitative' />
+      <column caption='Gap' datatype='real' name='[gap]' role='measure' type='quantitative' />
+      <column caption='Id' datatype='string' name='[id]' role='dimension' type='nominal' />
+      <column aggregation='Avg' caption='Latitude' datatype='real' name='[latitude]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
+      <column aggregation='Avg' caption='Longitude' datatype='real' name='[longitude]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
+      <column caption='Mag Type' datatype='string' name='[magType]' role='dimension' type='nominal' />
+      <column caption='Mag' datatype='real' name='[mag]' role='measure' type='quantitative' />
+      <column caption='Net' datatype='string' name='[net]' role='dimension' type='nominal' />
+      <column caption='Nst' datatype='integer' name='[nst]' role='measure' type='quantitative' />
+      <column caption='Place' datatype='string' name='[place]' role='dimension' type='nominal' />
+      <column caption='Rms' datatype='real' name='[rms]' role='measure' type='quantitative' />
+      <column caption='Time1' datatype='string' name='[time]' role='dimension' type='nominal' />
+      <column caption='Type' datatype='string' name='[type]' role='dimension' type='nominal' />
+      <column caption='Updated' datatype='string' name='[updated]' role='dimension' type='nominal' />
+      <column-instance column='[magType]' derivation='None' name='[none:magType:nk]' pivot='key' type='nominal' />
+      <layout common-percentage='0.743363' dim-ordering='alphabetic' measure-ordering='alphabetic' parameter-percentage='0.256637' show-structure='true' user-set-layout-v2='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:magType:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;mwp&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Mt&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;mwr&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;mw&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;mb&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;mwb&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;mww&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;mwc&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;mj&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;uk&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;ms&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <datasource-dependencies datasource='Parameters'>
+        <column caption='Start Date' datatype='date' name='[Parameter 1]' param-domain-type='range' role='measure' type='quantitative' value='#1900-01-05#'>
+          <calculation class='tableau' formula='#1900-01-05#' />
+          <range max='#2014-03-17#' min='#1900-01-05#' />
+        </column>
+        <column caption='End Date' datatype='date' name='[Parameter 2]' param-domain-type='range' role='measure' type='quantitative' value='#2014-03-17#'>
+          <calculation class='tableau' formula='#2014-03-17#' />
+          <range max='#2014-03-17#' min='#1900-01-05#' />
+        </column>
+      </datasource-dependencies>
+      <object-graph>
+        <objects>
+          <object caption='query' id='query_8C2842A278274749A6492FF7DC0B8E85'>
+            <properties context=''>
+              <relation connection='excel-direct.1ktr02n007p4hm132olqs06k60rs' name='query' table='[query$]' type='table'>
+                <columns gridOrigin='A1:R8314:no:A1:R8314:0' header='yes' outcome='6'>
+                  <column datatype='string' name='time' ordinal='0' />
+                  <column datatype='date' name='Date' ordinal='1' />
+                  <column datatype='datetime' name='Time' ordinal='2' />
+                  <column datatype='real' name='F4' ordinal='3' />
+                  <column datatype='real' name='latitude' ordinal='4' />
+                  <column datatype='real' name='longitude' ordinal='5' />
+                  <column datatype='real' name='depth' ordinal='6' />
+                  <column datatype='real' name='mag' ordinal='7' />
+                  <column datatype='string' name='magType' ordinal='8' />
+                  <column datatype='integer' name='nst' ordinal='9' />
+                  <column datatype='real' name='gap' ordinal='10' />
+                  <column datatype='real' name='dmin' ordinal='11' />
+                  <column datatype='real' name='rms' ordinal='12' />
+                  <column datatype='string' name='net' ordinal='13' />
+                  <column datatype='string' name='id' ordinal='14' />
+                  <column datatype='string' name='updated' ordinal='15' />
+                  <column datatype='string' name='place' ordinal='16' />
+                  <column datatype='string' name='type' ordinal='17' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='Depth In Kim Histogram'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontsize='11'>Depth In Kim Histogram</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query (Mag6PlusEarthquakes_1900-2013)' name='federated.0oyigft0bcj7ed1dq0ymp1oaz037' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0oyigft0bcj7ed1dq0ymp1oaz037'>
+            <column aggregation='None' datatype='integer' name='[Depth (bin)]' role='dimension' type='quantitative'>
+              <calculation class='bin' decimals='1' formula='[depth]' peg='0' size='50' />
+            </column>
+            <column-instance column='[depth]' derivation='Count' name='[cnt:depth:qk]' pivot='key' type='quantitative' />
+            <column caption='Depth' datatype='real' name='[depth]' role='measure' type='quantitative' />
+            <column-instance column='[Depth (bin)]' derivation='None' name='[none:Depth (bin):qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:depth:qk]' scope='rows' value='' />
+            <format attr='title' class='0' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Depth (bin):qk]' scope='cols' value='Depth' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:depth:qk]' palette='orange_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#ffffff' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='8' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-width' value='1' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing custom-mark-size-in-axis-units='1.0' mark-alignment='mark-alignment-left' mark-sizing-setting='marks-scaling-on' use-custom-mark-size='false' />
+            <encodings>
+              <color column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:depth:qk]' />
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:depth:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:depth:qk]</rows>
+        <cols>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Depth (bin):qk]</cols>
+        <show-full-range>
+          <column>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[Depth (bin)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{C872A2CB-0AD4-49FF-8038-2AC1F5D38AC0}' />
+    </worksheet>
+    <worksheet name='Earthquake Detail With Total Nst'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontsize='11'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query (Mag6PlusEarthquakes_1900-2013)' name='federated.0oyigft0bcj7ed1dq0ymp1oaz037' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0oyigft0bcj7ed1dq0ymp1oaz037'>
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column caption='Depth' datatype='real' name='[depth]' role='measure' type='quantitative' />
+            <column caption='Mag' datatype='real' name='[mag]' role='measure' type='quantitative' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[depth]' derivation='None' name='[none:depth:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[mag]' derivation='None' name='[none:mag:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[place]' derivation='None' name='[none:place:nk]' pivot='key' type='nominal' />
+            <column caption='Nst' datatype='integer' name='[nst]' role='measure' type='quantitative' />
+            <column caption='Place' datatype='string' name='[place]' role='dimension' type='nominal' />
+            <column-instance column='[nst]' derivation='Sum' name='[sum:nst:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='border-width' value='1' />
+            <format attr='border-color' value='#ffffff' />
+            <format attr='border-style' value='solid' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:place:nk]' value='296' />
+            <format attr='border-width' data-class='subtotal' value='0' />
+            <format attr='border-color' value='#ffffff' />
+            <format attr='border-style' value='solid' />
+            <format attr='band-color' scope='rows' value='#555555' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Date:ok]' value='*dd mmmm yyyy' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='subtotal' value='0' />
+            <format attr='border-color' value='#ffffff' />
+            <format attr='border-style' value='solid' />
+            <format attr='band-color' scope='rows' value='#555555' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+            <format attr='band-size' scope='rows' value='1' />
+            <format attr='band-level' scope='rows' value='3' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-size' value='8' />
+            <format attr='font-weight' value='normal' />
+            <format attr='color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-color' scope='rows' value='#ffffff' />
+            <format attr='stroke-color' scope='cols' value='#ffffff' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-color' value='#ffffff' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[sum:nst:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Date:ok] / ([federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:place:nk] / ([federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:mag:ok] / [federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:depth:ok])))</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{395A5263-71CE-4E56-BE51-76E721A25ADD}' />
+    </worksheet>
+    <worksheet name='Magnitude Histogram'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontsize='11'>Magnitude Histogram</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query (Mag6PlusEarthquakes_1900-2013)' name='federated.0oyigft0bcj7ed1dq0ymp1oaz037' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0oyigft0bcj7ed1dq0ymp1oaz037'>
+            <column aggregation='None' datatype='integer' name='[Mag (bin)]' role='dimension' type='quantitative'>
+              <calculation class='bin' decimals='-2' formula='[mag]' peg='0' size='0.25' />
+            </column>
+            <column-instance column='[mag]' derivation='Count' name='[cnt:mag:qk]' pivot='key' type='quantitative' />
+            <column caption='Mag' datatype='real' name='[mag]' role='measure' type='quantitative' />
+            <column-instance column='[Mag (bin)]' derivation='None' name='[none:Mag (bin):qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Mag (bin):qk]' included-values='non-null' />
+          <slices>
+            <column>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Mag (bin):qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Mag (bin):qk]' scope='cols' value='Magnitude' />
+            <format attr='title' class='0' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:mag:qk]' scope='rows' value='' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:mag:qk]' palette='orange_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#ffffff' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='8' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-width' value='1' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing custom-mark-size-in-axis-units='1.0' mark-alignment='mark-alignment-left' mark-sizing-setting='marks-scaling-on' use-custom-mark-size='false' />
+            <encodings>
+              <color column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:mag:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:mag:qk]</rows>
+        <cols>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Mag (bin):qk]</cols>
+        <show-full-range>
+          <column>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[Mag (bin)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{7B55F4CC-D8CD-4AD1-BFE6-97022B532C74}' />
+    </worksheet>
+    <worksheet name='Relationship Between Depth And MAgnitude'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontsize='11'>Relationship Between Depth And Magnitude</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query (Mag6PlusEarthquakes_1900-2013)' name='federated.0oyigft0bcj7ed1dq0ymp1oaz037' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0oyigft0bcj7ed1dq0ymp1oaz037'>
+            <column caption='Depth' datatype='real' name='[depth]' role='measure' type='quantitative' />
+            <column caption='Mag' datatype='real' name='[mag]' role='measure' type='quantitative' />
+            <column-instance column='[depth]' derivation='None' name='[none:depth:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[mag]' derivation='None' name='[none:mag:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:mag:qk]' included-values='non-null' />
+          <slices>
+            <column>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:mag:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:mag:qk]' scope='rows' value='Magnitude' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:mag:qk]' palette='orange_gold_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#ffffff' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='8' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-width' value='1' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:mag:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='shape' value=':filled/circle' />
+                <format attr='size' value='0.55972373485565186' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:mag:qk]</rows>
+        <cols>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:depth:qk]</cols>
+        <show-full-range>
+          <column>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[Depth (bin)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{AE10F1E1-7768-4035-A846-590165FB6257}' />
+    </worksheet>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query (Mag6PlusEarthquakes_1900-2013)' name='federated.0oyigft0bcj7ed1dq0ymp1oaz037' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0oyigft0bcj7ed1dq0ymp1oaz037'>
+            <column caption='Total Earthquakes' datatype='string' name='[Calculation_1870682745690812417]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='&quot;Total Earthquakes&quot;' />
+            </column>
+            <column-instance column='[id]' derivation='Count' name='[cnt:id:qk]' pivot='key' type='quantitative' />
+            <column caption='Id' datatype='string' name='[id]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1870682745690812417]' derivation='None' name='[none:Calculation_1870682745690812417:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='261' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#ffffff' />
+            <format attr='font-size' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Calculation_1870682745690812417:nk]' />
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:id:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{5B110F66-6B0F-436F-A876-75B2096FA870}' />
+    </worksheet>
+    <worksheet name='Sheet 1 (2)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query (Mag6PlusEarthquakes_1900-2013)' name='federated.0oyigft0bcj7ed1dq0ymp1oaz037' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0oyigft0bcj7ed1dq0ymp1oaz037'>
+            <column caption='Average Dmin' datatype='string' name='[Calculation_1870682745691090946]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='&quot;Average Dmin&quot;' />
+            </column>
+            <column-instance column='[dmin]' derivation='Avg' name='[avg:dmin:qk]' pivot='key' type='quantitative' />
+            <column caption='Dmin' datatype='real' name='[dmin]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1870682745691090946]' derivation='None' name='[none:Calculation_1870682745691090946:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='261' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#ffffff' />
+            <format attr='font-size' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Calculation_1870682745691090946:nk]' />
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[avg:dmin:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{8234A85E-88DC-468D-AD59-CBC27B75B1A3}' />
+    </worksheet>
+    <worksheet name='Sheet 1 (3)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query (Mag6PlusEarthquakes_1900-2013)' name='federated.0oyigft0bcj7ed1dq0ymp1oaz037' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0oyigft0bcj7ed1dq0ymp1oaz037'>
+            <column caption='Average Gap' datatype='string' name='[Calculation_1870682745691643909]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='&quot;Average Gap&quot;' />
+            </column>
+            <column-instance column='[gap]' derivation='Avg' name='[avg:gap:qk]' pivot='key' type='quantitative' />
+            <column caption='Gap' datatype='real' name='[gap]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1870682745691643909]' derivation='None' name='[none:Calculation_1870682745691643909:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='261' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#ffffff' />
+            <format attr='font-size' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Calculation_1870682745691643909:nk]' />
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[avg:gap:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{FC0CD2E5-B184-4ED4-B9E3-EBF698B06322}' />
+    </worksheet>
+    <worksheet name='Sheet 1 (4)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query (Mag6PlusEarthquakes_1900-2013)' name='federated.0oyigft0bcj7ed1dq0ymp1oaz037' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0oyigft0bcj7ed1dq0ymp1oaz037'>
+            <column caption='Average Nst' datatype='string' name='[Calculation_1870682745691729926]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='&quot;Average Nst&quot;' />
+            </column>
+            <column-instance column='[nst]' derivation='Avg' name='[avg:nst:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1870682745691729926]' derivation='None' name='[none:Calculation_1870682745691729926:nk]' pivot='key' type='nominal' />
+            <column caption='Nst' datatype='integer' name='[nst]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='261' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#ffffff' />
+            <format attr='font-size' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Calculation_1870682745691729926:nk]' />
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[avg:nst:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{2D0CEC12-8437-47BD-9E9E-BBE7719C1B90}' />
+    </worksheet>
+    <worksheet name='Sheet 1 (5)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query (Mag6PlusEarthquakes_1900-2013)' name='federated.0oyigft0bcj7ed1dq0ymp1oaz037' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0oyigft0bcj7ed1dq0ymp1oaz037'>
+            <column caption='Average Depth' datatype='string' name='[Calculation_1870682745691217923]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='&quot;Average Depth&quot;' />
+            </column>
+            <column-instance column='[depth]' derivation='Avg' name='[avg:depth:qk]' pivot='key' type='quantitative' />
+            <column caption='Depth' datatype='real' name='[depth]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1870682745691217923]' derivation='None' name='[none:Calculation_1870682745691217923:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='261' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#ffffff' />
+            <format attr='font-size' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Calculation_1870682745691217923:nk]' />
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[avg:depth:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{DEF21FFB-7E51-47DC-A01A-5B70CFAB30CC}' />
+    </worksheet>
+    <worksheet name='Sheet 1 (6)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query (Mag6PlusEarthquakes_1900-2013)' name='federated.0oyigft0bcj7ed1dq0ymp1oaz037' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0oyigft0bcj7ed1dq0ymp1oaz037'>
+            <column caption='Average Rms' datatype='string' name='[Calculation_1870682745691836423]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='&quot;Average Rms&quot;' />
+            </column>
+            <column-instance column='[rms]' derivation='Avg' name='[avg:rms:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1870682745691836423]' derivation='None' name='[none:Calculation_1870682745691836423:nk]' pivot='key' type='nominal' />
+            <column caption='Rms' datatype='real' name='[rms]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='261' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#ffffff' />
+            <format attr='font-size' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Calculation_1870682745691836423:nk]' />
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[avg:rms:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{0BF69688-FF92-4B56-B4F4-33AD484D5C2F}' />
+    </worksheet>
+    <worksheet name='Sheet 1 (7)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query (Mag6PlusEarthquakes_1900-2013)' name='federated.0oyigft0bcj7ed1dq0ymp1oaz037' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0oyigft0bcj7ed1dq0ymp1oaz037'>
+            <column caption='Max Gap' datatype='string' name='[Calculation_1870682745691942920]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='&quot;Max Gap&quot;' />
+            </column>
+            <column caption='Gap' datatype='real' name='[gap]' role='measure' type='quantitative' />
+            <column-instance column='[gap]' derivation='Max' name='[max:gap:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1870682745691942920]' derivation='None' name='[none:Calculation_1870682745691942920:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='261' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#ffffff' />
+            <format attr='font-size' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Calculation_1870682745691942920:nk]' />
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[max:gap:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{9FAF3BFB-89A0-494B-8EF2-AC0AA477D519}' />
+    </worksheet>
+    <worksheet name='Total Earthquakes By Places'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontsize='11'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query (Mag6PlusEarthquakes_1900-2013)' name='federated.0oyigft0bcj7ed1dq0ymp1oaz037' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0oyigft0bcj7ed1dq0ymp1oaz037'>
+            <column-instance column='[depth]' derivation='Avg' name='[avg:depth:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[gap]' derivation='Avg' name='[avg:gap:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[latitude]' derivation='Avg' name='[avg:latitude:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[longitude]' derivation='Avg' name='[avg:longitude:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[mag]' derivation='Avg' name='[avg:mag:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[id]' derivation='Count' name='[cnt:id:qk]' pivot='key' type='quantitative' />
+            <column caption='Depth' datatype='real' name='[depth]' role='measure' type='quantitative' />
+            <column caption='Gap' datatype='real' name='[gap]' role='measure' type='quantitative' />
+            <column caption='Id' datatype='string' name='[id]' role='dimension' type='nominal' />
+            <column aggregation='Avg' caption='Latitude' datatype='real' name='[latitude]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
+            <column aggregation='Avg' caption='Longitude' datatype='real' name='[longitude]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
+            <column caption='Mag' datatype='real' name='[mag]' role='measure' type='quantitative' />
+            <column-instance column='[place]' derivation='None' name='[none:place:nk]' pivot='key' type='nominal' />
+            <column caption='Place' datatype='string' name='[place]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[avg:longitude:qk]' field-type='quantitative' max='43258390.794881433' min='-20611166.884636793' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[avg:latitude:qk]' field-type='quantitative' max='12972959.290640652' min='-14735157.419919617' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:id:qk]' palette='orange_gold_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+          <style-rule element='map-layer'>
+            <format attr='enabled' id='b01002_001e' value='false' />
+            <format attr='enabled' id='b01002_002e' value='false' />
+            <format attr='enabled' id='b01002_003e' value='false' />
+            <format attr='enabled' id='dp02_0001e' value='false' />
+            <format attr='enabled' id='dp02_0015e' value='false' />
+            <format attr='enabled' id='dp03_0027e_plus_dp03_0029e' value='false' />
+            <format attr='enabled' id='dp03_0028e' value='false' />
+            <format attr='enabled' id='dp03_0030e_plus_dp03_0031e' value='false' />
+            <format attr='enabled' id='dp03_0062e' value='false' />
+            <format attr='enabled' id='dp03_0088e' value='false' />
+            <format attr='enabled' id='dp04_0001e' value='false' />
+            <format attr='enabled' id='dp04_0046e' value='false' />
+            <format attr='enabled' id='dp04_0047e' value='false' />
+            <format attr='enabled' id='dp04_0089e' value='false' />
+            <format attr='enabled' id='dp05_0001e' value='false' />
+            <format attr='enabled' id='dp05_0002e_div_dp05_0003e' value='false' />
+            <format attr='enabled' id='dp05_0032e' value='false' />
+            <format attr='enabled' id='dp05_0033e' value='false' />
+            <format attr='enabled' id='dp05_0034e' value='false' />
+            <format attr='enabled' id='dp05_0039e' value='false' />
+            <format attr='enabled' id='dp05_0047e' value='false' />
+            <format attr='enabled' id='dp05_0053e' value='false' />
+            <format attr='enabled' id='dp05_0066e' value='false' />
+            <format attr='enabled' id='dp05_0077e' value='false' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0' />
+            <format attr='map-style' value='dark' />
+          </style-rule>
+          <style-rule element='map-data-layer'>
+            <format attr='palette' value='tableau-map-blue-green-light' />
+            <format attr='geo-area-type' value='State' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:id:qk]' />
+              <size column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:id:qk]' />
+              <lod column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:place:nk]' />
+              <tooltip column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[avg:depth:qk]' />
+              <tooltip column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[avg:gap:qk]' />
+              <tooltip column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[avg:mag:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='0.69165748357772827' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[avg:latitude:qk]</rows>
+        <cols>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[avg:longitude:qk]</cols>
+      </table>
+      <simple-id uuid='{204C4DB7-1D29-4198-BD57-E88E9DBCD625}' />
+    </worksheet>
+    <worksheet name='Total Earthquakes By Year And Type'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontsize='11'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query (Mag6PlusEarthquakes_1900-2013)' name='federated.0oyigft0bcj7ed1dq0ymp1oaz037' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Start Date' datatype='date' name='[Parameter 1]' param-domain-type='range' role='measure' type='quantitative' value='#1900-01-05#'>
+              <calculation class='tableau' formula='#1900-01-05#' />
+              <range max='#2014-03-17#' min='#1900-01-05#' />
+            </column>
+            <column caption='End Date' datatype='date' name='[Parameter 2]' param-domain-type='range' role='measure' type='quantitative' value='#2014-03-17#'>
+              <calculation class='tableau' formula='#2014-03-17#' />
+              <range max='#2014-03-17#' min='#1900-01-05#' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.0oyigft0bcj7ed1dq0ymp1oaz037'>
+            <column aggregation='Sum' caption='Study Period' datatype='integer' name='[Calculation_1870682745690198016]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='IF [Date]&gt;= [Parameters].[Parameter 1] AND [Date] &lt;= [Parameters].[Parameter 2] THEN 1&#13;&#10;ELSE 0&#13;&#10;END' />
+            </column>
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column-instance column='[id]' derivation='Count' name='[cnt:id:qk]' pivot='key' type='quantitative' />
+            <column caption='Id' datatype='string' name='[id]' role='dimension' type='nominal' />
+            <column caption='Mag Type' datatype='string' name='[magType]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1870682745690198016]' derivation='None' name='[none:Calculation_1870682745690198016:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[magType]' derivation='None' name='[none:magType:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Date]' derivation='Year-Trunc' name='[tyr:Date:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Calculation_1870682745690198016:ok]'>
+            <groupfilter function='member' level='[none:Calculation_1870682745690198016:ok]' member='1' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Calculation_1870682745690198016:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:id:qk]' scope='rows' value='' />
+            <format attr='height' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[tyr:Date:qk]' value='56' />
+            <format attr='display' class='0' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[tyr:Date:qk]' scope='cols' value='false' />
+            <format attr='width' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:id:qk]' value='32' />
+            <encoding attr='space' class='0' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:id:qk]' field-type='quantitative' max='212' min='8' range-type='fixed' scope='rows' type='space' />
+            <encoding attr='space' class='0' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[tyr:Date:qk]' field-type='quantitative' max='#2012-01-08 19:29:18.296#' min='#1894-07-13 01:54:03.211#' range-type='fixed' scope='cols' type='space' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='border-width' value='0' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-color' value='#ffffff' />
+            <format attr='border-width' value='1' />
+            <format attr='border-style' value='solid' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-color' value='#ffffff' />
+            <format attr='border-style' value='solid' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#ffffff' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='8' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='fill-above' id='refline0' value='#00000000' />
+            <format attr='fill-below' id='refline0' value='#00000000' />
+            <format attr='stroke-color' id='refline0' value='#ffffff4b' />
+            <format attr='text-format' id='refline0' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='line-visibility' scope='rows' value='on' />
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+            <format attr='stroke-color' scope='rows' value='#ffffff' />
+            <format attr='line-visibility' scope='cols' value='on' />
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+            <format attr='stroke-color' scope='cols' value='#ffffff' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-width' value='1' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+            <encodings>
+              <color column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:magType:nk]' />
+            </encodings>
+            <reference-line axis-column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:id:qk]' enable-instant-analytics='true' formula='average' id='refline0' label-type='value' probability='95' scope='per-pane' value-column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:id:qk]' z-order='1' />
+          </pane>
+        </panes>
+        <rows>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:id:qk]</rows>
+        <cols>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[tyr:Date:qk]</cols>
+      </table>
+      <simple-id uuid='{64F9FC33-4287-47D5-975B-CC3D75CDE6CA}' />
+    </worksheet>
+    <worksheet name='Total Earthquakes By Year And Type (2)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontsize='11'>Total Earthquakes By Month And Type</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query (Mag6PlusEarthquakes_1900-2013)' name='federated.0oyigft0bcj7ed1dq0ymp1oaz037' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Start Date' datatype='date' name='[Parameter 1]' param-domain-type='range' role='measure' type='quantitative' value='#1900-01-05#'>
+              <calculation class='tableau' formula='#1900-01-05#' />
+              <range max='#2014-03-17#' min='#1900-01-05#' />
+            </column>
+            <column caption='End Date' datatype='date' name='[Parameter 2]' param-domain-type='range' role='measure' type='quantitative' value='#2014-03-17#'>
+              <calculation class='tableau' formula='#2014-03-17#' />
+              <range max='#2014-03-17#' min='#1900-01-05#' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.0oyigft0bcj7ed1dq0ymp1oaz037'>
+            <column aggregation='Sum' caption='Study Period' datatype='integer' name='[Calculation_1870682745690198016]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='IF [Date]&gt;= [Parameters].[Parameter 1] AND [Date] &lt;= [Parameters].[Parameter 2] THEN 1&#13;&#10;ELSE 0&#13;&#10;END' />
+            </column>
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column-instance column='[id]' derivation='Count' name='[cnt:id:qk]' pivot='key' type='quantitative' />
+            <column caption='Id' datatype='string' name='[id]' role='dimension' type='nominal' />
+            <column caption='Mag Type' datatype='string' name='[magType]' role='dimension' type='nominal' />
+            <column-instance column='[Date]' derivation='Month' name='[mn:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Calculation_1870682745690198016]' derivation='None' name='[none:Calculation_1870682745690198016:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[magType]' derivation='None' name='[none:magType:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Calculation_1870682745690198016:ok]'>
+            <groupfilter function='member' level='[none:Calculation_1870682745690198016:ok]' member='1' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:Calculation_1870682745690198016:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='border-width' value='0' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-color' value='#ffffff' />
+            <format attr='border-width' value='1' />
+            <format attr='border-style' value='solid' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[mn:Date:ok]' value='iLLL' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-color' value='#ffffff' />
+            <format attr='border-style' value='solid' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#ffffff' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='8' />
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='fill-above' id='refline0' value='#00000000' />
+            <format attr='fill-below' id='refline0' value='#00000000' />
+            <format attr='stroke-color' id='refline0' value='#ffffff4b' />
+            <format attr='text-format' id='refline0' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='line-visibility' scope='rows' value='on' />
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+            <format attr='stroke-color' scope='rows' value='#ffffff' />
+            <format attr='line-visibility' scope='cols' value='on' />
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+            <format attr='stroke-color' scope='cols' value='#ffffff' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-width' value='1' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:magType:nk]' />
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:id:qk]' />
+              <text column='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:magType:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='datalabel'>
+                <format attr='color-mode' value='user' />
+                <format attr='color' value='#000000' />
+                <format attr='font-size' value='4' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:id:qk]</rows>
+        <cols>[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[mn:Date:ok]</cols>
+      </table>
+      <simple-id uuid='{FF72BBC7-045F-46E2-A853-0817F72AD0A4}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#000000' />
+        </style-rule>
+        <_.fcp.IndividualControlFormatting.true...style-rule element='parameter-ctrl'>
+          <_.fcp.IndividualControlFormatting.true...format attr='border-color' field='[Parameters].[Parameter 1]' value='#ffffff' />
+          <_.fcp.IndividualControlFormatting.true...format attr='border-style' field='[Parameters].[Parameter 1]' value='solid' />
+          <_.fcp.IndividualControlFormatting.true...format attr='color' field='[Parameters].[Parameter 1]' value='#ffffff' />
+          <_.fcp.IndividualControlFormatting.true...format attr='font-weight' field='[Parameters].[Parameter 1]' value='bold' />
+          <_.fcp.IndividualControlFormatting.true...format attr='font-size' field='[Parameters].[Parameter 1]' value='8' />
+        </_.fcp.IndividualControlFormatting.true...style-rule>
+      </style>
+      <size maxheight='1050' maxwidth='1850' minheight='1050' minwidth='1850' sizing-mode='fixed' />
+      <datasources>
+        <datasource name='Parameters' />
+      </datasources>
+      <datasource-dependencies datasource='Parameters'>
+        <column caption='Start Date' datatype='date' name='[Parameter 1]' param-domain-type='range' role='measure' type='quantitative' value='#1900-01-05#'>
+          <calculation class='tableau' formula='#1900-01-05#' />
+          <range max='#2014-03-17#' min='#1900-01-05#' />
+        </column>
+        <column caption='End Date' datatype='date' name='[Parameter 2]' param-domain-type='range' role='measure' type='quantitative' value='#2014-03-17#'>
+          <calculation class='tableau' formula='#2014-03-17#' />
+          <range max='#2014-03-17#' min='#1900-01-05#' />
+        </column>
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='92095' id='7' param='horz' type-v2='layout-flow' w='99136' x='432' y='7143'>
+            <zone h='92095' id='5' type-v2='layout-basic' w='99136' x='432' y='7143'>
+              <zone h='35804' id='11' name='Relationship Between Depth And MAgnitude' w='22703' x='432' y='63434'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='30016' id='13' name='Depth In Kim Histogram' w='22703' x='432' y='33418'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='26275' id='15' name='Magnitude Histogram' w='22703' x='432' y='7143'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='53707' id='17' name='Total Earthquakes By Year And Type (2)' w='44595' x='54973' y='7143'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='38388' id='18' name='Total Earthquakes By Places' w='44595' x='54973' y='60850'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='46048' id='19' name='Earthquake Detail With Total Nst' w='31838' x='23135' y='7143'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='46047' id='20' name='Total Earthquakes By Year And Type' w='31838' x='23135' y='53191'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='6381' id='9' mode='slider' param='[Parameters].[Parameter 1]' type-v2='paramctrl' w='49568' x='432' y='762'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone fixed-size='408' h='6381' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='49568' x='50000' y='762'>
+            <zone h='6381' id='10' mode='slider' param='[Parameters].[Parameter 2]' type-v2='paramctrl' w='49568' x='50000' y='762'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='4000' id='14' name='Depth In Kim Histogram' pane-specification-id='0' param='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:depth:qk]' type-v2='color' w='6865' x='92432' y='60762' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='2250' minheight='2250' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='30' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98476' id='29' param='vert' type-v2='layout-flow' w='99136' x='432' y='762'>
+                <zone h='6381' id='9' mode='slider' param='[Parameters].[Parameter 1]' type-v2='paramctrl' w='49568' x='432' y='762'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='6381' id='10' mode='slider' param='[Parameters].[Parameter 2]' type-v2='paramctrl' w='49568' x='50000' y='762'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='268' h='26275' id='15' is-fixed='true' name='Magnitude Histogram' w='22703' x='432' y='7143'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='46048' id='19' is-fixed='true' name='Earthquake Detail With Total Nst' w='31838' x='23135' y='7143'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='53707' id='17' is-fixed='true' name='Total Earthquakes By Year And Type (2)' w='44595' x='54973' y='7143'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='30016' id='13' is-fixed='true' name='Depth In Kim Histogram' w='22703' x='432' y='33418'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='4000' id='14' name='Depth In Kim Histogram' pane-specification-id='0' param='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:depth:qk]' type-v2='color' w='6865' x='92432' y='60762'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='46047' id='20' is-fixed='true' name='Total Earthquakes By Year And Type' w='31838' x='23135' y='53191'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='38388' id='18' is-fixed='true' name='Total Earthquakes By Places' w='44595' x='54973' y='60850'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='35804' id='11' is-fixed='true' name='Relationship Between Depth And MAgnitude' w='22703' x='432' y='63434'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{C9703FA4-C340-44AA-8C0C-E327A696A9A7}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' show-side-pane='false' source-height='37'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{93AFD860-E09D-43AA-8D69-89595B3EDEA1}' />
+    </window>
+    <window class='worksheet' name='Sheet 1 (2)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{FE9CBB66-CABF-45EC-9CFB-6B8F9F47DF70}' />
+    </window>
+    <window class='worksheet' name='Sheet 1 (3)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2AC4476C-B923-45F3-A782-6C2415CEC096}' />
+    </window>
+    <window class='worksheet' name='Sheet 1 (4)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{83B71028-989A-4024-8DBB-B198DABA3A93}' />
+    </window>
+    <window class='worksheet' name='Sheet 1 (5)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{9B8F2C4A-70C9-49CF-A125-DF389904167C}' />
+    </window>
+    <window class='worksheet' name='Sheet 1 (6)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{110C7F6E-3B9A-488F-910F-93AFA68323A1}' />
+    </window>
+    <window class='worksheet' name='Sheet 1 (7)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{473251D1-A157-4C00-BEAF-DA27C6A14825}' />
+    </window>
+    <window class='worksheet' name='Total Earthquakes By Year And Type'>
+      <cards>
+        <edge name='left'>
+          <strip size='100'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='100'>
+            <card pane-specification-id='0' param='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:magType:nk]' type='color' />
+            <card mode='slider' param='[Parameters].[Parameter 1]' type='parameter' />
+            <card mode='slider' param='[Parameters].[Parameter 2]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{AC1DBEFD-F339-49C8-89D2-BCC8413F68D7}' />
+    </window>
+    <window class='worksheet' name='Total Earthquakes By Year And Type (2)'>
+      <cards>
+        <edge name='left'>
+          <strip size='104'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='100'>
+            <card mode='slider' param='[Parameters].[Parameter 1]' type='parameter' />
+            <card mode='slider' param='[Parameters].[Parameter 2]' type='parameter' />
+            <card pane-specification-id='0' param='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:magType:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{96DA442A-6751-4D3D-80C9-BDAAE0C4604D}' />
+    </window>
+    <window class='worksheet' name='Magnitude Histogram'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:mag:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{972AABEC-F92A-41C9-AA97-8743F1D57CE7}' />
+    </window>
+    <window class='worksheet' name='Depth In Kim Histogram'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:depth:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{5E9AE50E-41C7-4C0F-947D-39881346998D}' />
+    </window>
+    <window class='worksheet' name='Relationship Between Depth And MAgnitude'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:mag:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{DB8C157C-FE06-4149-AF9C-6A66D68780FE}' />
+    </window>
+    <window class='worksheet' name='Total Earthquakes By Places'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[cnt:id:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{DB99F284-9DFE-4CFF-8ED7-3692B00D6A7D}' />
+    </window>
+    <window class='worksheet' name='Earthquake Detail With Total Nst'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{15A470E4-656A-4D38-AE4F-410D207DEFBF}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Depth In Kim Histogram' />
+        <viewpoint name='Earthquake Detail With Total Nst' />
+        <viewpoint name='Magnitude Histogram'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Relationship Between Depth And MAgnitude'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Total Earthquakes By Places'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Total Earthquakes By Year And Type'>
+          <zoom type='entire-view' />
+          <highlight field='[federated.0oyigft0bcj7ed1dq0ymp1oaz037].[none:magType:nk]'>
+            <bucket-selection />
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Total Earthquakes By Year And Type (2)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='14' />
+      <simple-id uuid='{38CEA86B-0CFF-4DE1-8D4B-8E2119D74593}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+      B9NOoRUBnZgBAAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
